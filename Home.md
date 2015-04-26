@@ -44,6 +44,7 @@ Das Modell, bzw. die Methoden der DIN EN ISO 9241-210 (Verstehen und Festlegen d
 Eine Kombination aus diesen beiden letzten Methoden ("usage centered design" und ISO) scheint optimal für die Entwicklung der Anwendung und wird gewählt.  
 
 ### Kommunikationsmodell
+
 ### Risiken
 ### PoC
 ### Architekturdiagramm
