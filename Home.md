@@ -32,6 +32,7 @@ tauschticket.de - Netzwerk für gebührenpflichtigen Artikeltausch. Funktioniert
 hitflip.de - Netzwerk für gebührenpflichtigen Medienartikeltausch. Hier können Artikel für beliebig viele Flips, die fiktive Währung von hitflip.de verkauft werden. Es fallen pro Kauf zusätzlich 0,99€-1,99€ Gebühren an. Flips werden vom Anbieter auch zum Kauf angeboten. Vorteile genauso wie bei tauschticket.de.  
  
 ### Alleinstellungsmerkmale
+Die "Stöbern-Funktion", die es ermöglicht die Angebote der Nutzer zu sehen, die Bücher auf ihrer Wunschliste haben, welche man selbst in der Bibliothek hat ist in neu. Dann kann der Nutzer einfach ein gefundenes Buch zur Wunschliste hinzufügen und schon gibt es eine Übereinstimmung. So ist es für alle Nutzer attraktiv beliebte Bücher einzustellen. Wirklich direkten Büchertausch gibt es nicht, die recherchierten Seiten arbeiten alle mit einer fiktiven Währung, um die Notwendigkeit einer Übereinstimmung zu umgehen.
 ### Methodischer Rahmen
 ### Kommunikationsmodell
 ### Risiken
