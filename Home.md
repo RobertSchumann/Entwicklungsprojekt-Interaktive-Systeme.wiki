@@ -17,7 +17,7 @@ Als strategisches Ziel muss die Bereitstellung der im Exposé genannten, gewüns
 Taktisches Ziel muss die Lauffähigkeit der Anwendung in einer Testumgebung sein. Es sollen alle gewünschten Funktionen in diesem Rahmen ausführbar sein.  
 
 •Operative Ziele (kurzfristig)  
-Als operatives Ziel muss die Kommunikation zwischen den Nutzern und dem Anwendungs-Server, dem E-Mail-Server, sowie die Kommunikation der Nutzer untereinander funktionieren. Es soll die Automatisierung des Abgleichs der "Bibliotheken" und "Wunschlisten" der Nutzer und die darauf folgende Generierung der Nachricht realisiert werden.
+Als operatives Ziel muss die Kommunikation zwischen den Nutzern und dem Anwendungs-Server, dem E-Mail-Server, sowie die Kommunikation der Nutzer untereinander funktionieren. Es soll die Automatisierung des Abgleichs der "Bibliotheken" und "Wunschlisten" der Nutzer und die darauf folgende Generierung der Benachrichtigung realisiert werden. Es kann die Nutzerverwaltung, das Bewertungssystem und die Verfolgungsoption umgesetzt werden.
  
 ### related-works (Marktrecherche)
 ### Alleinstellungsmerkmale
