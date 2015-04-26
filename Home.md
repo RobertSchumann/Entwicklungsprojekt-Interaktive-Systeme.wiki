@@ -10,12 +10,14 @@ Durch den automatisierten Abgleich zwischen Bibliotheken und Wunschlisten der Nu
 Alle oder die meisten Bücher existieren häufiger, als sie von Personen aktuell benötigt werden, um ihren Wissens- oder Unterhaltungsbedarf zu decken. Vielen ist das "ein Dorn im Auge", da ja für die Herstellung von Büchern wertvolle Ressourcen benötigt werden. Außerdem ist auch eine schöne Idee, ein Buch, das man gerne gelesen hat an jemand anderen weiterzugeben, anstatt es nur in seinem Regal verstauben zu lassen, oder gar wegzuschmeißen. Wirtschaftlich kann sich die Anwendung lohnen, indem man sie über ein Abonement, Gebühren für kommerzielle Nutzung oder Nutzerspenden finanziert.
 ## MS2
 ### Zielhierarchie
-•Strategische Ziele (langfristig)
-Als strategisches Ziel wird die Bereitstellung der im Exposé genannten, gewünschten Funktionalitäten in ihrem vollen Umfang festgelegt, sowie die Umsetzung weiterer, im Verlauf des Projektes entwickelter Ideen zurverbesserung der Nutzungserfahrung.  
+•Strategische Ziele (langfristig)  
+Als strategisches Ziel muss die Bereitstellung der im Exposé genannten, gewünschten Funktionalitäten in ihrem vollen Umfang festgelegt werden. Weiterhin sollen im Verlauf des Projektes entwickelte Ideen zur Verbesserung der Nutzungserfahrung umgesetzt werden.  
 
-•Taktische Ziele (mittelfristig)
-Taktisches Ziel ist die 
-•Operative Ziele (kurzfristig)
+•Taktische Ziele (mittelfristig)  
+Taktisches Ziel muss die Lauffähigkeit der Anwendung in einer Testumgebung sein. Es sollen alle gewünschten Funktionen in diesem Rahmen ausführbar sein.  
+
+•Operative Ziele (kurzfristig)  
+Als operatives Ziel muss die Kommunikation zwischen den Nutzern und dem Anwendungs-Server, dem E-Mail-Server, sowie die Kommunikation der Nutzer untereinander funktionieren. Es soll die Automatisierung des Abgleichs der "Bibliotheken" und "Wunschlisten" der Nutzer und die darauf folgende Generierung der Nachricht realisiert werden.
  
 ### related-works (Marktrecherche)
 ### Alleinstellungsmerkmale
