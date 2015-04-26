@@ -1,7 +1,7 @@
 # Entwicklungprojekt Interaktive Systeme an der FH Köln 2015 von Robert Schumann   
-## Exposé
+## Exposé Buchtausch
 ### Nutzungsproblem
-
+Es existieren einige Plattformen zum sogenannten Book Sharing, dem Büchertausch zwischen zwei Usern. Doch bei allen diesen Lösungen kann man zwar nach einzelnen Werken oder auch den Werken eines Autoren suchen, aber Funktionen wie das Anlegen einer Liste der Bücher, die der User selbst zum Tausch anbietet (hier im weiteren Verlauf Bibliothek genannt) und einer "Wunschliste" mit automatisierter Benachrichtigung für die User (per E-Mail oder SMS), falls ein anderer User ein Buch anbietet, das auf der eigenen Wunschliste steht und ein Buch aus der eigenen Bibliothek sucht. So muss man nicht umständlich nach angebotenen Büchern suchen, sondern wird bei einer solchen Übereinstimmung automatisch benachrichtigt.
 ### Zielsetzung
 
 ### Verteilte Anwendungslogik
