@@ -32,8 +32,17 @@ tauschticket.de - Netzwerk für gebührenpflichtigen Artikeltausch. Funktioniert
 hitflip.de - Netzwerk für gebührenpflichtigen Medienartikeltausch. Hier können Artikel für beliebig viele Flips, die fiktive Währung von hitflip.de verkauft werden. Es fallen pro Kauf zusätzlich 0,99€-1,99€ Gebühren an. Flips werden vom Anbieter auch zum Kauf angeboten. Vorteile genauso wie bei tauschticket.de.  
  
 ### Alleinstellungsmerkmale
-Die "Stöbern-Funktion", die es ermöglicht die Angebote der Nutzer zu sehen, die Bücher auf ihrer Wunschliste haben, welche man selbst in der Bibliothek hat ist in neu. Dann kann der Nutzer einfach ein gefundenes Buch zur Wunschliste hinzufügen und schon gibt es eine Übereinstimmung. So ist es für alle Nutzer attraktiv beliebte Bücher einzustellen. Wirklich direkten Büchertausch gibt es nicht, die recherchierten Seiten arbeiten alle mit einer fiktiven Währung, um die Notwendigkeit einer Übereinstimmung zu umgehen.
+Die "Stöbern-Funktion", die es ermöglicht die Angebote der Nutzer zu sehen, die Bücher auf ihrer Wunschliste haben, welche man selbst in der Bibliothek hat ist in neu. Dann kann der Nutzer einfach ein gefundenes Buch zur Wunschliste hinzufügen und schon gibt es eine Übereinstimmung. So ist es für alle Nutzer attraktiv beliebte Bücher einzustellen. Wirklich direkten Büchertausch gibt es nicht, die recherchierten Seiten arbeiten alle mit einer fiktiven Währung, um die Notwendigkeit einer Übereinstimmung zu umgehen.  
+
 ### Methodischer Rahmen
+Da die Gebrauchstauglichkeit ein wichtiger Aspekt ist, wenn es darum geht  mit einer Anwendung viele Nutzer/Nutzergruppen zu erreichen, müssen Nutzer und die Benutzung im Allgemeinen besonders betrachtet werden. Hierzu werden MCI-Methoden für die Entwicklung analysiert. Eine generelle Unterscheidung ist die der benutzerzentrierten Entwicklung (user centered design) gegenüber der Aufgaben und Ziel orientierten Entwicklung (usage centered design).  
+Das Modell „discount usability engineering” nach Nielsen scheint ungeeignet und wird nicht angewendet, da es zu schlank wirkt, um alle wirklich wichtigen Usability-Ergebnisse für die Entwicklung des Systems liefern zu können.
+Das Modell „usability engeneering lifecycle” nach Deborah Mayhew (Anforderungsanalyse, Designen/Testen/Entwickeln, Installation) scheint zunächst geeignet, geht aber zu wenig auf den Aspekt der Anforderungsanalyse ein, dem bei der geplanten Anwendung ein großes Maß an Wichtigkeit zugemessen wird, da die Erwartungen der Nutzer unbedingt erfüllt werden sollen.
+Das Modell „scenario based usability engineering” nach Rosson und Carrol basiert auf Szenarien. Hier wird stark auf Nutzungskontexte und Aktivitäten eingegangen. Szenarien können ein gutes Mittel sein, um die Nutzer zu beschreiben. Da die Beschreibung der Nutzer für die geplante Anwendung aber nicht so sehr im Fokus steht wird dieses Model nicht gewählt.
+Beim Modell „usage centered design“ nach Constantine und Lockwood werden Rollen und ihre Beziehungen modelliert und analysiert. Hierbei steht der Verwendungszweck im Mittelpunkt, dadurch scheint es optimal.  
+Das Modell, bzw. die Methoden der DIN EN ISO 9241-210 (Verstehen und Festlegen des Nutzungskontexts, Festlegen von Benutzeranforderungen und organisatorischen Anforderungen, Entwerfen von Gestaltungslösungen, Beurteilen von Gestaltungslösungen gegenüber Anforderungen) sind ein sinnvoller Weg. Vor allem, dass diese Norm mit unterschiedlichen Modellen gut kombiniert werden kann bietet einen großen Vorteil.  
+Eine Kombination aus diesen beiden letzten Methoden ("usage centered design" und ISO) scheint optimal für die Entwicklung der Anwendung und wird gewählt.  
+
 ### Kommunikationsmodell
 ### Risiken
 ### PoC
