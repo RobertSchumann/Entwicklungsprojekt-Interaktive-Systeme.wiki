@@ -7,7 +7,8 @@ Die Anwendung muss den Nutzern ermöglichen ihr Profil zu verwalten, Wunschliste
 ### Verteilte Anwendungslogik
 Durch den automatisierten Abgleich zwischen Bibliotheken und Wunschlisten der Nutzer und der bei Übereinstimmung automatischen E-Mail- oder SMS-Benachrichtigung ist die Verteiltheit gewährleistet.
 ### Wirtschaftliche und gesellschaftliche Relevanz
-Alle oder die meisten Bücher existieren häufiger, als sie von Personen aktuell benötigt werden, um ihren Wissens- oder Unterhaltungsbedarf zu decken. Vielen ist das "ein Dorn im Auge", da ja für die Herstellung von Büchern wertvolle Ressourcen benötigt werden. Außerdem ist auch eine schöne Idee, ein Buch, das man gerne gelesen hat an jemand anderen weiterzugeben, anstatt es nur in seinem Regal verstauben zu lassen, oder gar wegzuschmeißen. Wirtschaftlich kann sich die Anwendung lohnen, indem man sie über ein Abonement, Gebühren für kommerzielle Nutzung oder Nutzerspenden finanziert.
+Alle oder die meisten Bücher existieren häufiger, als sie von Personen aktuell benötigt werden, um ihren Wissens- oder Unterhaltungsbedarf zu decken. Vielen ist das "ein Dorn im Auge", da ja für die Herstellung von Büchern wertvolle Ressourcen benötigt werden. Außerdem ist auch eine schöne Idee, ein Buch, das man gerne gelesen hat an jemand anderen weiterzugeben, anstatt es nur in seinem Regal verstauben zu lassen, oder gar wegzuschmeißen. Wirtschaftlich kann sich die Anwendung lohnen, indem man sie über ein Abonement, Gebühren für kommerzielle Nutzung oder Nutzerspenden finanziert.  
+
 ## MS2
 ### Zielhierarchie
 •Strategische Ziele (langfristig)  
@@ -25,8 +26,11 @@ Vorteile der eigenen Anwendung sind vor allem das gezielte Suchen nach Autoren, 
     
 bookmooch.com - Netzwerk für kostenlosen Büchertausch. Der Idee der geplanten Anwendung recht ähnlich, vor allem, da es auch über ein System mit Wunsch- und Bestandsliste verfügt, doch mit ein paar relevanten Unterschieden. Auf bookmoonch.com können Bücher angeboten werden und der Anbieter erhält einen zehntel Punkt dafür. Für das Versenden eines Buches an einen anderen Nutzer bekommt er einen Punkt. Um ein angebotenes Buch zu erhalten muss ein Nutzer lediglich einen Punkt "ausgeben". Nachteile von bookmoonch.com sind offensichtlich. Misbrauch ist leicht: Anmelden unter Synonym, zehn Bücher anbieten und ein Buch zugeschickt bekommen. Vorteile der eigenen Anwendung speziell gegenüber bookmoonch.com ist also vor allem der optionale, kostenpflichtige Treuhandservice. Außerdem die direktere Einbindung von kommerziellen Anbietern.  
   
-tauschticket.de - Netzwerk für gebührenpflichtigen Büchertausch  
-hitflip.de - Tauschplattform für Bücher und Mediengüter (CDs, DVDs, Hörbücher usw.)
+tauschticket.de - Netzwerk für gebührenpflichtigen Artikeltausch. Funktioniert über Tickets, die man für vertauschte Artikel erhält (1-5). Hier fallen 0,49€ Gebühr pro ertauschtem Artikel an. Vorteile der eigenen Anwendung sind vor allem die Möglichkeit des kostenfreien Tausches, die Einbindung kommerzieller Anbieter und die Möglichkeit des Verfolgens der Bücher.  
+  
+
+hitflip.de - Tauschplattform für Bücher und Mediengüter (CDs, DVDs, Hörbücher usw.). Hier können Artikel für beliebig viele Flips, die fiktive Währung von hitflip.de verkauft werden. Es fallen pro Kauf zusätzlich 0,99€-1,99€ Gebühren an. Flips werden vom Anbieter auch zum Kauf angeboten. Vorteile genauso wie bei tauschticket.de.  
+ 
 ### Alleinstellungsmerkmale
 ### Methodischer Rahmen
 ### Kommunikationsmodell
