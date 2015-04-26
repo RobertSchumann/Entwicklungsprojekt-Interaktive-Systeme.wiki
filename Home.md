@@ -29,7 +29,7 @@ bookmooch.com - Netzwerk für kostenlosen Büchertausch. Der Idee der geplanten 
 tauschticket.de - Netzwerk für gebührenpflichtigen Artikeltausch. Funktioniert über Tickets, die man für vertauschte Artikel erhält (1-5). Hier fallen 0,49€ Gebühr pro ertauschtem Artikel an. Vorteile der eigenen Anwendung sind vor allem die Möglichkeit des kostenfreien Tausches, die Einbindung kommerzieller Anbieter und die Möglichkeit des Verfolgens der Bücher.  
   
 
-hitflip.de - Tauschplattform für Bücher und Mediengüter (CDs, DVDs, Hörbücher usw.). Hier können Artikel für beliebig viele Flips, die fiktive Währung von hitflip.de verkauft werden. Es fallen pro Kauf zusätzlich 0,99€-1,99€ Gebühren an. Flips werden vom Anbieter auch zum Kauf angeboten. Vorteile genauso wie bei tauschticket.de.  
+hitflip.de - Netzwerk für gebührenpflichtigen Medienartikeltausch. Hier können Artikel für beliebig viele Flips, die fiktive Währung von hitflip.de verkauft werden. Es fallen pro Kauf zusätzlich 0,99€-1,99€ Gebühren an. Flips werden vom Anbieter auch zum Kauf angeboten. Vorteile genauso wie bei tauschticket.de.  
  
 ### Alleinstellungsmerkmale
 ### Methodischer Rahmen
