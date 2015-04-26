@@ -20,6 +20,10 @@ Taktisches Ziel muss die Lauffähigkeit der Anwendung in einer Testumgebung sein
 Als operatives Ziel muss die Kommunikation zwischen den Nutzern und dem Anwendungs-Server, dem E-Mail-Server, sowie die Kommunikation der Nutzer untereinander funktionieren. Es soll die Automatisierung des Abgleichs der "Bibliotheken" und "Wunschlisten" der Nutzer und die darauf folgende Generierung der Benachrichtigung realisiert werden. Es kann die Nutzerverwaltung, das Bewertungssystem und die Verfolgungsoption umgesetzt werden.
  
 ### related-works (Marktrecherche)
+bookcrossing.com - Netzwerk für kostenlosen Büchertausch  
+bookmooch.com - Netzwerk für kostenlosen Büchertausch  
+tauschticket.de - Netzwerk für gebührenpflichtigen Büchertausch  
+hitflip.de - Tauschplattform für Bücher und Mediengüter (CDs, DVDs, Hörbücher usw.)
 ### Alleinstellungsmerkmale
 ### Methodischer Rahmen
 ### Kommunikationsmodell
