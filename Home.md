@@ -1,5 +1,5 @@
 # Entwicklungprojekt Interaktive Systeme an der FH Köln 2015 von Robert Schumann   
-## Exposé Buchtausch
+## MS1 Exposé Buchtausch
 ### Nutzungsproblem
 Es existieren einige Plattformen zum sogenannten Book Sharing, dem Büchertausch zwischen zwei Nutzern. Doch bei allen diesen Lösungen kann man zwar nach einzelnen Werken oder auch den Werken eines Autoren suchen, aber es fehlen Funktionen, die das Anlegen einer Liste der Bücher, die der Nutzer selbst zum Tausch anbietet (hier im weiteren Verlauf Bibliothek genannt), sowie das Erstellen einer "Wunschliste" der gesuchten Bücher ermöglichen. Falls ein anderer Nutzer nun ein Buch anbietet, das auf der eigenen Wunschliste steht und ein Buch aus der eigenen Bibliothek sucht, werden beide automatisiert (per E-Mail oder SMS) benachrichtigt. So muss man nicht umständlich nach angebotenen Büchern suchen, sondern wird bei einer solchen Übereinstimmung automatisch benachrichtigt.
 ### Zielsetzung
@@ -8,3 +8,14 @@ Die Anwendung muss den Nutzern ermöglichen ihr Profil zu verwalten, Wunschliste
 Durch den automatisierten Abgleich zwischen Bibliotheken und Wunschlisten der Nutzer und der bei Übereinstimmung automatischen E-Mail- oder SMS-Benachrichtigung ist die Verteiltheit gewährleistet.
 ### Wirtschaftliche und gesellschaftliche Relevanz
 Alle oder die meisten Bücher existieren häufiger, als sie von Personen aktuell benötigt werden, um ihren Wissens- oder Unterhaltungsbedarf zu decken. Vielen ist das "ein Dorn im Auge", da ja für die Herstellung von Büchern wertvolle Ressourcen benötigt werden. Außerdem ist auch eine schöne Idee, ein Buch, das man gerne gelesen hat an jemand anderen weiterzugeben, anstatt es nur in seinem Regal verstauben zu lassen, oder gar wegzuschmeißen. Wirtschaftlich kann sich die Anwendung lohnen, indem man sie über ein Abonement, Gebühren für kommerzielle Nutzung oder Nutzerspenden finanziert.
+## MS2
+### Zielhierarchie
+### related-works (Marktrecherche)
+### Alleinstellungsmerkmale
+### Methodischer Rahmen
+### Kommunikationsmodell
+### Risiken
+### PoC
+### Architekturdiagramm
+### Architekturbegründung
+### Projektplan
