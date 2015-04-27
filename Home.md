@@ -63,9 +63,10 @@ Benachrichtigung bei Übereinstimmung an Clients versenden
 
 ### Architekturdiagramm
 siehe Architektur.png  
+Die Anwendung soll mittels Java und node.js realisiert werden, da diese aus dem Studium bekannte Technologien sind. Als Protokolle werden HTML und JSON (oder XML) verwendet. Die Anwendung soll auf Windows-Betriebssystemen laufen. 
 
 ### Architekturbegründung
-  
+Es wird eine Desktop-Anwendung umgesetzt. Eine reine Umsetzung für mobile Endgeräte scheint hier nicht sinnvoll, da niemand alle seine Bücher mit sich herumträgt. Trotzdem kann die Anwendung noch für mobile Endgeräten optimiert werden. Da Android auf Java basiert, bzw. Java unterstützt wird stellt dies kein Problem dar.    
 
 ### Projektplan
 siehe Projektplan1.pdf
