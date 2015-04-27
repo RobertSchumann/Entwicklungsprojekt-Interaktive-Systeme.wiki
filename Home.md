@@ -47,7 +47,7 @@ Eine Kombination aus diesen beiden letzten Methoden ("usage centered design" und
 Siehe Kommunikation.png  
 Der Server verwaltet die Nutzerdaten (account management).  
 Topics (Buch-Artikel) werden über externe Suche von den Nutzern gefunden (ISBN, Autor, Titel).  
-Message Broker verwaltet topics und teilt bei Übereinstimmung zwischen Nutzern (publish Bibliothek und subscribe Wunschliste bei gleichem topic) diese den Nutzern mit. Dies geschieht über das Senden eines Tauschangebotes. Nehmen beide Nutzer das Angebot an wird das topic aktualisiert und beideNutzer erhalten die relevanten Nutzerdaten des jeweils anderen Clients.   
+Message Broker verwaltet topics und teilt bei Übereinstimmung zwischen Nutzern (publish Bibliothek und subscribe Wunschliste bei gleichem topic) diese den Nutzern mit. Dies geschieht über das Senden eines Tauschangebotes. Nehmen beide Nutzer das Angebot an wird das topic aktualisiert und beide Nutzer erhalten die relevanten Nutzerdaten des jeweils anderen Clients.   
 
 ### Risiken
 Ein Risiko in der Entwicklungperiode ist, das Meilensteine nicht eingehalten werden können, aufgrund technischer Hindernisse, schlechter/ungenauer Planung im Vorfeld oder beispielsweise auch Krankheit. Wenn es abzusehen ist, das das Projekt nicht im vollen Umfang realisiert werden kann, sollte die Priorisierung der Ziele zu Rate gezogen werden und weniger wichtige Ziele sollten dann nicht mehr umgesetzt werden. Um Meilensteine einhalten zu können muss also auf solche Faktoren in der Planung, namentlich dem Projektplan möglichst detailliert eingegangen werden; es müssen Pufferzeiten einkalkuliert werden. Pufferzeiten wirken Ausfällen entgegen und können im Idealfall sogar dazu führen, das man mehr Zeit für die Umsetzung weniger wichtiger Ziele hat. Ist die Planung des Projektes hingegen schlecht, so kann es dazu kommen, dass der Zeit- bzw. Personen-Aufwand viel größer ist als zunächst angenommen. Das gefährdet das gesammte Projekt in Hinsicht auf gewünschten Umfang und wirkt zusätzlich demotivierend, was wiederum negative Auswirkungen hat.  
@@ -61,5 +61,9 @@ Bibliothek und Wunschliste erzeugen (topics)
 Benachrichtigung bei Übereinstimmung an Clients versenden    
 
 ### Architekturdiagramm
+siehe Architektur.png  
+
 ### Architekturbegründung
+  
+
 ### Projektplan
