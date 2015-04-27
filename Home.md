@@ -44,7 +44,7 @@ Das Modell, bzw. die Methoden der DIN EN ISO 9241-210 (Verstehen und Festlegen d
 Eine Kombination aus diesen beiden letzten Methoden ("usage centered design" und ISO) scheint optimal für die Entwicklung der Anwendung und wird gewählt.  
 
 ### Kommunikationsmodell
-Siehe Kommunikation.jpg  
+Siehe Kommunikation.png  
 Der Server verwaltet die Nutzerdaten (account management).  
 Topics (Buch-Artikel) werden über externe Suche von den Nutzern gefunden (ISBN, Autor, Titel).  
 Message Broker verwaltet topics und teilt bei Übereinstimmung zwischen Nutzern (publish Bibliothek und subscribe Wunschliste bei gleichem topic) diese den Nutzern mit.   
