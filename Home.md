@@ -52,6 +52,13 @@ Message Broker verwaltet Änderungen an topics und teilt bei Übereinstimmung zw
 Ein Risiko in der Entwicklungperiode ist, das Meilensteine nicht eingehalten werden können, aufgrund technischer Hindernisse, schlechter/ungenauer Planung im Vorfeld oder beispielsweise auch Krankheit. Wenn es abzusehen ist, das das Projekt nicht im vollen Umfang realisiert werden kann, sollte die Priorisierung der Ziele zu Rate gezogen werden und weniger wichtige Ziele sollten dann nicht mehr umgesetzt werden. Um Meilensteine einhalten zu können muss also auf solche Faktoren in der Planung, namentlich dem Projektplan möglichst detailliert eingegangen werden; es müssen Pufferzeiten einkalkuliert werden. Pufferzeiten wirken Ausfällen entgegen und können im Idealfall sogar dazu führen, das man mehr Zeit für die Umsetzung weniger wichtiger Ziele hat. Ist die Planung des Projektes hingegen schlecht, so kann es dazu kommen, dass der Zeit- bzw. Personen-Aufwand viel größer ist als zunächst angenommen. Das gefährdet das gesammte Projekt in Hinsicht auf gewünschten Umfang und wirkt zusätzlich demotivierend, was wiederum negative Auswirkungen hat.  
 
 ### PoC
+Server aufsetzen  
+Clients mit Server verbinden  
+Mit ISBN-Suche verbinden  
+Buch-Artikel finden und topic erstellen  
+Bibliothek und Wunschliste erzeugen (topics)  
+Benachrichtigung bei Übereinstimmung an Clients versenden    
+
 ### Architekturdiagramm
 ### Architekturbegründung
 ### Projektplan
