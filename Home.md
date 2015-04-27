@@ -44,10 +44,11 @@ Das Modell, bzw. die Methoden der DIN EN ISO 9241-210 (Verstehen und Festlegen d
 Eine Kombination aus diesen beiden letzten Methoden ("usage centered design" und ISO) scheint optimal für die Entwicklung der Anwendung und wird gewählt.  
 
 ### Kommunikationsmodell
-Siehe Kommunikation.png  
+Siehe Kommunikation.png, Buch suchen.png und Stöbern.png  
 Der Server verwaltet die Nutzerdaten (account management).  
-Topics (Buch-Artikel) werden über externe Suche von den Nutzern gefunden (ISBN, Autor, Titel). [synchron]  
+Noch nicht vorhandene topics (Buch-Artikel) werden über externe Suche von den Nutzern gefunden (ISBN, Autor, Titel), ausgewählt und das topic wird erstellt. [synchron]  
 Message Broker verwaltet topics und teilt bei Übereinstimmung zwischen Nutzern (publish Bibliothek und subscribe Wunschliste bei gleichem topic) diese den Nutzern mit. Dies geschieht über das Senden eines Tauschangebotes. Nehmen beide Nutzer das Angebot an wird das topic aktualisiert und beide Nutzer erhalten die relevanten Nutzerdaten des jeweils anderen Clients. [asynchron]   
+Stöbert der Nutzer nach Büchern bekommt er alle Nutzer angezeigt, die nach Büchern suchen, die er selbst anbietet. hier kann nach verschiedenen Kriterien sortiert werden, zum Beispiel Menge der angebotenen Bücher.  
 
 ### Risiken
 Ein Risiko in der Entwicklungperiode ist, das Meilensteine nicht eingehalten werden können, aufgrund technischer Hindernisse, schlechter/ungenauer Planung im Vorfeld oder beispielsweise auch Krankheit. Wenn es abzusehen ist, das das Projekt nicht im vollen Umfang realisiert werden kann, sollte die Priorisierung der Ziele zu Rate gezogen werden und weniger wichtige Ziele sollten dann nicht mehr umgesetzt werden. Um Meilensteine einhalten zu können muss also auf solche Faktoren in der Planung, namentlich dem Projektplan möglichst detailliert eingegangen werden; es müssen Pufferzeiten einkalkuliert werden. Pufferzeiten wirken Ausfällen entgegen und können im Idealfall sogar dazu führen, das man mehr Zeit für die Umsetzung weniger wichtiger Ziele hat. Ist die Planung des Projektes hingegen schlecht, so kann es dazu kommen, dass der Zeit- bzw. Personen-Aufwand viel größer ist als zunächst angenommen. Das gefährdet das gesammte Projekt in Hinsicht auf gewünschten Umfang und wirkt zusätzlich demotivierend, was wiederum negative Auswirkungen hat.  
