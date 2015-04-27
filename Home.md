@@ -68,4 +68,4 @@ siehe Architektur.png
   
 
 ### Projektplan
-siehe Projektplan.png
+siehe Projektplan1.pdf
